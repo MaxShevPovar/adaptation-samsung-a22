@@ -1,0 +1,2 @@
+KERNEL=="mtk_disp_mgr", MODE="0666"
+KERNEL=="ion", MODE="0666"
