@@ -1,0 +1,12 @@
+[Unit]
+Description=Force load WiFi modules for Samsung A22
+After=local-fs.target lxc@android.service
+Before=network.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/lib/adaptation-samsung-a22/force-load-wifi-modules.sh
+
+[Install]
+WantedBy=multi-user.target
