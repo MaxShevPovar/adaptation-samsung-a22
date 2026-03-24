@@ -1,0 +1,11 @@
+{
+  "name": "Samsung Galaxy A22",
+  "x-res": 720,
+  "y-res": 1600,
+  "cutouts": [
+    {
+      "name": "notch",
+      "path": "M 310 0 L 410 0 L 410 52 L 310 52 Z"
+    }
+  ]
+}
